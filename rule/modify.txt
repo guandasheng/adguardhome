@@ -1,6 +1,6 @@
 [关圣®云去广告DNS 去广告规则列表]
 ! Title: modify.txt
-! Last Modified: 2026-12-28 13:18:53
+! Last Modified: 2026-12-29 02:43:41
 ! Homepage: https://github.com/guandasheng/TheBestAdrules/
 ! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt)
 *-ad.video.yximgs.com*
@@ -644,6 +644,7 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 .n.2.1.l60.js^
 ://*.a-akamaihd.com^
 ://mine.torrent.pw^
+-events-collector.spot.im^
 .1.1.1.l80.js^
 ://jhf.ru^
 /^139\.45\.19[5-7]\.\d{1,3}/
@@ -659,6 +660,7 @@ fd3e:4f5a:5b81::1              dns.msftncsi.com
 .tpm.pw^
 /62.76.25.2(7|8)/
 .gameleads.ru^
+.prod.pr.analytics.console.aws.a2z.com
 .piccash.net^
 .webhop.net^
 /^139\.45\.197\.2(4[0-9]|5[0-4]):/
@@ -683,13 +685,13 @@ wykop.pl$badfilter
 .ecommtools.com^
 .adonweb.ru^
 ://o0e.ru^
+-upaas.ucweb.com^
 .vipko.ru^
 /^23\.109\.73\.\d{3}/
 ####################################################################################
 ! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
 -skadsdkless.appsflyersdk.com^
 -spiky.clevertap-prod.com^
--events-collector.spot.im^
 -logsdk.kwai-pro.com^
 .tvp.tv^
 ://tru.am^
@@ -723,8 +725,8 @@ wykop.pl$badfilter
 -telemetry.officeapps.live.com^
 .skadsdkless.appsflyersdk.com^
 -rtb.gravite.net^
--upaas.ucweb.com^
-.prod.pr.analytics.console.aws.a2z.com
+! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
+.stape.net
 ! 👇This Part Merge from: GOODBYEADS (https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt)
 @@||click.appcast.io^|
 @@/\.(gif|jpe?g|png|webp)#(\/?.+)?(\/(ad)s?\/|\/ad-)/
@@ -745,7 +747,6 @@ wykop.pl$badfilter
 @@||cmp.inmobi.com^|
 @@||api.karte.io^|
 @@|affiliate.notion.so^|
-.stape.net
 @@||links.e.theatlantic.com^|
 @@||go.adjust.com^|
 @@||goto.walmart.com^|
